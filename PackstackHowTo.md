@@ -13,6 +13,9 @@ Quick page on how I used [Packstack](https://github.com/fedora-openstack/packsta
 4) Follow the instructions here: https://github.com/fedora-openstack/packstack but do them on your host machine, not on your target OpenStack VM. Things to note:
 
 * use Option 1 (using answer file)
-* edit the hostname in the answer file to that of your virtual machine you want to install the stack on
+* edit the hostname in the answer file to that of your virtual machine you want to install the stack on, eg:
+`CONFIG_GLANCE_HOST=172.31.1.65`
+* I disabled the CINDER install since that means you have to muck with storage.  will get that going eventually:
+`CONFIG_CINDER_INSTALL=n`
 * for the CONFIG_SSH_KEY I specify my ssh key in: `~/.ssh/id_rsa.pub`
 
