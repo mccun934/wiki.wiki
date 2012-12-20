@@ -20,3 +20,38 @@ Quick page on how I used [Packstack](https://github.com/fedora-openstack/packsta
 `CONFIG_NOVA_INSTALL=n`
 * for the CONFIG_SSH_KEY I specify my ssh key in: `~/.ssh/id_rsa.pub`
 
+## Example install
+
+Looks like:
+
+```
+$ ./bin/packstack --answer-file=ans.txt
+Welcome to Installer setup utility
+
+Installing:
+Clean Up...                                              [ DONE ]
+Pre Plugin Setup...                                      [ DONE ]
+Setting Up ssh keys...                                   [ DONE ]
+Create MySQL Manifest...                                 [ DONE ]
+Creating Keystone Manifest...                            [ DONE ]
+Adding Glance Keystone Manifest entries...               [ DONE ]
+Creating Galnce Manifest...                              [ DONE ]
+Creating OS Client Manifest...                           [ DONE ]
+Creating OS Horizon Manifest...                          [ DONE ]
+Adding Swift Keystone Manifest entries...                [ DONE ]
+Creating OS Swift builder Manifests...                   [ DONE ]
+Creating OS Swift proxy Manifests...                     [ DONE ]
+Creating OS Swift storage Manifests...                   [ DONE ]
+Creating OS Swift Common Manifests...                    [ DONE ]
+Preparing Servers...                                     [ DONE ]
+Installing Puppet...                                     [ DONE ]
+Copying Puppet modules/manifests...                      [ DONE ]
+Applying Puppet manifests...
+Applying /var/tmp/eca31780-c164-486c-9519-adeecdc443e4/manifests/172.31.1.65_mysql.pp
+Testing if puppet apply is finished : 172.31.1.65_mysql.pp.log
+...
+```
+
+
+
+
