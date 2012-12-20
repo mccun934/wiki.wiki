@@ -15,7 +15,8 @@ Quick page on how I used [Packstack](https://github.com/fedora-openstack/packsta
 * use Option 1 (using answer file)
 * edit the hostname in the answer file to that of your virtual machine you want to install the stack on, eg:
 `CONFIG_GLANCE_HOST=172.31.1.65`
-* I disabled the CINDER install since that means you have to muck with storage.  will get that going eventually:
+* I disabled the CINDER and NOVA install since that means you have to muck with storage and networks.  will get that going eventually:
 `CONFIG_CINDER_INSTALL=n`
+`CONFIG_NOVA_INSTALL=n`
 * for the CONFIG_SSH_KEY I specify my ssh key in: `~/.ssh/id_rsa.pub`
 
