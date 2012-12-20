@@ -1,12 +1,16 @@
-## Packstack + OpenStack HowTo
+## Packstack + OpenStack HowTo for RHEL 6.3
 
 Quick page on how I used [Packstack](https://github.com/fedora-openstack/packstack) to install [OpenStack](http://www.openstack.org/)
 
 1) install a new RHEL 6.3 virtual machine on my workstation using [snap-guest](https://github.com/mccun934/wiki/wiki/SnapGuestHowTo).  You can use whatever virt technology you want, but the key is to have RHEL 6.3 with ~10G of disk and 4+G of RAM roughly.
 
-2) make sure you can ssh from your workstation or host or machine *other* that the guest without requiring a password (I used my ssh key and added it to the guest with _ssh-copy-id root@<my-guest>_.  This makes the installation much much easier.
+2) make sure your system is registered to the Red Hat CDN:
 
-3) Follow the instructions here: https://github.com/fedora-openstack/packstack but do them on your host machine, not on your target OpenStack VM. Things to note:
+`subscription-manager --register --auto`
+
+3) make sure you can ssh from your workstation or host or machine *other* that the guest without requiring a password (I used my ssh key and added it to the guest with _ssh-copy-id root@<my-guest>_.  This makes the installation much much easier.
+
+4) Follow the instructions here: https://github.com/fedora-openstack/packstack but do them on your host machine, not on your target OpenStack VM. Things to note:
 
 * use Option 1 (using answer file)
 * edit the hostname in the answer file to that of your virtual machine you want to install the stack on
