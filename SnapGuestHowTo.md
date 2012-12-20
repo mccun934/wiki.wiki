@@ -53,14 +53,15 @@ DNS2=8.8.4.4
 GATEWAY=172.31.1.1
 ```
 
-4) restart your network:  `#service network restart` verify you have a bridge:
+3) restart your network:  `#service network restart` verify you have a bridge:
 ```
 # ifconfig |grep br0
 br0       Link encap:Ethernet  HWaddr 18:03:73:4D:16:C4  
 virbr0    Link encap:Ethernet  HWaddr 52:54:00:4D:59:55  
 ```
-5) Create a base guest with virt-manager + iso, name it something like rhel64-base.  Important that it ends in **-base**
-6) after base image is finished being created and booted you need to login and edit the network script file:
+4) Create a base guest with virt-manager + iso, name it something like rhel64-base.  Important that it ends in **-base**
+
+5) after base image is finished being created and booted you need to login and edit the network script file:
 
 /etc/sysconfig/network-scripts/ifcfg-eth0
 
@@ -74,15 +75,15 @@ NM_CONTROLLED="no"
 ONBOOT="yes"
 BOOTPROTO="dhcp"
 ```
-5) On your base guest **AND** host install avahi and components so you can ssh to your guests based on their name:
+6) On your base guest **AND** host install avahi and components so you can ssh to your guests based on their name:
 
 `yum -y install nss-mdns && service avahi-daemon start && chkconfig avahi-daemon on`
 
-6) shutdown the base image with virt-manager or virsh.  make sure it is fully powered off.
+7) shutdown the base image with virt-manager or virsh.  make sure it is fully powered off.
 
 ## setup snap-guest and shell scripts
 
-6) install snap-guest on your host: https://github.com/lzap/snap-guest Instructions found on that page.
+8) install snap-guest on your host: https://github.com/lzap/snap-guest Instructions found on that page.
 
 7) add these bash functions to your ~/.bashrc on your host
 
@@ -92,7 +93,7 @@ $ curl https://raw.github.com/mccun934/wiki/master/dotfiles/bashrc >> ~/.bashrc
 
 you will want to customize those to match your base images and local domain suffix
 
-8) test out snap-guest:
+9) test out snap-guest:
 
 ```sudo snap-guest -b <your-base-guest> -t some-test-guest -m 2000 -c 1 -d pdx.redhat.com```
 
@@ -105,7 +106,4 @@ $ ssh root@some-test-guest.local
 Last login: Thu Dec 20 10:01:35 2012 from 172.31.1.103
 [root@some-test-guest ~]# 
 ```
-
-
-
 
