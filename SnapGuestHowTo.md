@@ -1,6 +1,6 @@
-= mccun934's snap-guest workflow =
+# mccun934's snap-guest workflow
 
-== Setup your base image ==
+## Setup your base image 
 
 1) Setup your system to support KVM + bridged networking
 
@@ -74,10 +74,36 @@ NM_CONTROLLED="no"
 ONBOOT="yes"
 BOOTPROTO="dhcp"
 ```
-5) shutdown the base image with virt-manager or virsh.  make sure it is fully powered off.
-6) install snap-guest: https://github.com/lzap/snap-guest Instructions found on that page.
-7) add these bash functions
+5) On your base guest **AND** host install avahi and components so you can ssh to your guests based on their name:
 
+`yum -y install nss-mdns && service avahi-daemon start && chkconfig avahi-daemon on`
+
+6) shutdown the base image with virt-manager or virsh.  make sure it is fully powered off.
+
+## setup snap-guest and shell scripts
+
+6) install snap-guest on your host: https://github.com/lzap/snap-guest Instructions found on that page.
+
+7) add these bash functions to your ~/.bashrc on your host
+
+```
+$ curl https://raw.github.com/mccun934/wiki/master/dotfiles/bashrc >> ~/.bashrc
+~~~
+
+you will want to customize those to match your base images and local domain suffix
+
+8) test out snap-guest:
+
+```sudo snap-guest -b <your-base-guest> -t some-test-guest -m 2000 -c 1 -d pdx.redhat.com```
+
+This should bring up a virt-viewer terminal window
+
+Once the guest is booted you should be able to do:
+
+```
+$ ssh root@some-test-guest.local
+Last login: Thu Dec 20 10:01:35 2012 from 172.31.1.103
+[root@some-test-guest ~]# 
 ```
 
 
