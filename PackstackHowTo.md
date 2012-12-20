@@ -52,6 +52,10 @@ Testing if puppet apply is finished : 172.31.1.65_mysql.pp.log
 ...
 ```
 
+## Login
 
+Once you are done with the install you can just point your browser at:
+
+http://<your-ostack-host>/dashboard
 
 
