@@ -85,21 +85,19 @@ BOOTPROTO="dhcp"
 
 8) install snap-guest on your host: https://github.com/lzap/snap-guest Instructions found on that page.
 
-7) add these bash functions to your ~/.bashrc on your host
+9) add these bash functions to your ~/.bashrc on your host
 
-```
-$ curl https://raw.github.com/mccun934/wiki/master/dotfiles/bashrc >> ~/.bashrc
-~~~
+`$ curl https://raw.github.com/mccun934/wiki/master/dotfiles/bashrc >> ~/.bashrc`
 
 you will want to customize those to match your base images and local domain suffix
 
-9) test out snap-guest:
+10) test out snap-guest:
 
-```sudo snap-guest -b <your-base-guest> -t some-test-guest -m 2000 -c 1 -d pdx.redhat.com```
+`sudo snap-guest -b <your-base-guest> -t some-test-guest -m 2000 -c 1 -d pdx.redhat.com`
 
-This should bring up a virt-viewer terminal window
+This should bring up a virt-viewer terminal window.
 
-Once the guest is booted you should be able to do:
+11) Once the guest is booted you should be able to do:
 
 ```
 $ ssh root@some-test-guest.local
