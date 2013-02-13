@@ -12,7 +12,7 @@
  * 12GB+ disk
  * 2GB RAM
  * 2VCPU
- * assign crowbar0 and crowbar1 networks to guest
+ * assign crowbar0 and crowbar2 networks to guest
 * boot and install from ISO
  * login as crowbar/crowbar
  * sudo su (password crowbar)
