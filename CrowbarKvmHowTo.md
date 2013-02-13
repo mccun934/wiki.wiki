@@ -20,10 +20,10 @@
  * ./install your.host.name
  * run screen so you can view the progress.  Takes ~15 minutes or so to finish
   You can access the Crowbar server:
-  Crowbar UI on http://192.168.124.10:3000.  (crowbar/crowbar)
-  Chef UI on http://192.168.124.10:4040.  (admin/password)
-  Nagios on http://192.168.124.10/nagios3.  (nagiosadmin/password)
-  Ganglia on http://192.168.124.10/ganglia.  (nagiosadmin/password)
+  * Crowbar UI on http://192.168.124.10:3000.  (crowbar/crowbar)
+  * Chef UI on http://192.168.124.10:4040.  (admin/password)
+  * Nagios on http://192.168.124.10/nagios3.  (nagiosadmin/password)
+  * Ganglia on http://192.168.124.10/ganglia.  (nagiosadmin/password)
 
 * Setup a 2nd node but this time we PXE from the first node.  
  * 12GB+ disk
