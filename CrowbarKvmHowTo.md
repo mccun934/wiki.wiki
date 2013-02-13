@@ -10,7 +10,7 @@
  * crowbar2: 192.168.126.0/24
 * create management node with above ISO:
  * 12GB+ disk
- * 2GB RAM
+ * 4GB RAM
  * 2VCPU
  * assign crowbar0 and crowbar2 networks to guest
 * boot and install from ISO
