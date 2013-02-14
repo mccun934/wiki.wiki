@@ -5,6 +5,7 @@
 * download crowbar ISO: 
  * http://crowbar.zehicle.com/crowbar-folsom-beta1.iso
 * setup virtual networks (*DHCP DISABLED*)
+ In virt-manager, Edit -> Connection Details -> Virtual Networks
  * crowbar0: 192.168.122.0/24
  * crowbar1: 192.168.124.0/24
  * crowbar2: 192.168.126.0/24
