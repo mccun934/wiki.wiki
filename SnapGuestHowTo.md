@@ -7,7 +7,7 @@
 See for full details: http://www.howtoforge.com/how-to-install-kvm-and-libvirt-on-centos-6.2-with-bridged-networking
 ```
 # sudo su
-# yum -y install kvm libvirt
+# yum -y install kvm libvirt bridge-utils
 # service libvirtd restart
 # chkconfig libvirtd on
 ```
