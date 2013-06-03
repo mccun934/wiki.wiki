@@ -1,7 +1,8 @@
 my method for adding a disk to an existing vm
 
 I often have to add additional space to an existing KVM based guest on RHEL or Fedora.  I tried virt-resize but ran into a series of issues that made it kinda painful and not worth using.  I found just adding additional storage to the existing guest by extending the root LVM partition much easier todo.  Steps are below:
-note from beav: if you want to add space without restarting the VM, perform step #1 and then run "virsh attach-disk <domain> --source <disk image> --target <target>", target is usually "vdb".
+
+_note from beav: if you want to add space without restarting the VM, perform step #1 and then run "virsh attach-disk <domain> --source <disk image> --target <target>", target is usually "vdb"._
 
 0. Stop your guest
 
