@@ -37,11 +37,11 @@ Add the below with a ‘hdb’ that doesn’t conflict with any existing targets
 
 4.  Add the new disk to the system and extend the LV:
 
-    `# pvcreate /dev/hdb`
+    `# pvcreate /dev/vdb`
 
     Now, add it to the volume group that my logical volume is on
 
-    `# vgextend VolGroup /dev/hdb`
+    `# vgextend VolGroup /dev/vdb`
 
     Now that the volume group has more disk space, the logical volume can grow
 
