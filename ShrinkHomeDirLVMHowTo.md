@@ -4,12 +4,19 @@ How to shrink /home on a Linux machine
 
 >
 SIZE=`df -h | grep home | awk -F ' ' '{print $3}' | awk -F 'G' '{print $1}'`
+
 umount /dev/mapper/vg_*-lv_home
+
 e2fsck -f /dev/mapper/vg_*-lv_home
+
 /dev/mapper/vg_*-lv_home 5000M
+
 lvresize -f -L 5G /dev/mapper/vg_*-lv_home
+
 mount -a
+
 lvresize -L +`echo $SIZE`GB /dev/mapper/vg_*-lv_root
+
 resize2fs -p /dev/mapper/vg_*-lv_root
 >
 
