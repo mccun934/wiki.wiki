@@ -78,7 +78,7 @@ BOOTPROTO="dhcp"
 ```
 6) On your base guest **AND** host install avahi and components so you can ssh to your guests based on their name:
 
-`yum -y install nss-mdns && service avahi-daemon start && chkconfig avahi-daemon on`
+`yum -y install nss-mdns && service messagebus restart && service avahi-daemon start && chkconfig avahi-daemon on`
 
 7) shutdown the base image with virt-manager or virsh.  make sure it is fully powered off.
 
