@@ -1,9 +1,9 @@
 On your controller host (where you execute commands from)
 
-> # yum -y install ansible
-> # rm /etc/ansible/hosts
-> # alias ansible='ansible -k -u root -m shell all -a'
-> # edit /etc/ansible/hosts to contain your list of hostnames you want to control, eg:
-> # cat /etc/ansible/hosts 
+> yum -y install ansible
+> rm /etc/ansible/hosts
+> alias ansible='ansible -k -u root -m shell all -a'
+> edit /etc/ansible/hosts to contain your list of hostnames you want to control, eg:
+> cat /etc/ansible/hosts 
 > dhcp-8-30-226.lab.eng.rdu2.redhat.com
 > dhcp-8-30-195.lab.eng.rdu2.redhat.com
