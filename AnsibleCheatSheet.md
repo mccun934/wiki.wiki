@@ -5,7 +5,7 @@ On your controller host (where you execute commands from)
 yum -y install ansible
 rm /etc/ansible/hosts
 alias ansible='ansible -k -u root -m shell all -a'
-
+```
 edit /etc/ansible/hosts to contain your list of hostnames you want to control, eg:
 
 ```
