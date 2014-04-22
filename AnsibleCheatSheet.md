@@ -1,3 +1,4 @@
+## Setup
 On your controller host (where you execute commands from)
 
 `yum -y install ansible`
@@ -13,3 +14,7 @@ On your controller host (where you execute commands from)
 `dhcp-8-30-226.lab.eng.rdu2.redhat.com`
 
 `dhcp-8-30-195.lab.eng.rdu2.redhat.com`
+
+## Execute
+
+`ansible "uptime"`
