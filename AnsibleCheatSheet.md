@@ -17,9 +17,10 @@ On your controller host (where you execute commands from)
 
 Edit /etc/ansible/ansible.cfg:
 
-`# uncomment this to disable SSH key host checking`
-`host_key_checking = False`
-
+```
+# uncomment this to disable SSH key host checking
+host_key_checking = False`
+```
 
 
 ## Execute
