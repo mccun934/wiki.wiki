@@ -15,6 +15,13 @@ On your controller host (where you execute commands from)
 
 `dhcp-8-30-195.lab.eng.rdu2.redhat.com`
 
+Edit /etc/ansible/ansible.cfg:
+
+`# uncomment this to disable SSH key host checking`
+`host_key_checking = False`
+
+
+
 ## Execute
 
 `ansible "uptime"`
