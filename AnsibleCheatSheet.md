@@ -1,5 +1,5 @@
 ## Setup
-On your controller host (where you execute commands from)
+On your controller host (where you execute commands from), ensure you have **EPEL** and do:
 
 ```
 yum -y install ansible
