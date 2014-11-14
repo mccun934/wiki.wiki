@@ -3,8 +3,8 @@
 Download this simple bash script written by https://gist.github.com/stbenjam
 
 `
-# wget https://raw.githubusercontent.com/mccun934/playpen/master/bin/add-host.bash
-# chmod +x ./add-host.bash
+    # wget https://raw.githubusercontent.com/mccun934/playpen/master/bin/add-host.bash
+    # chmod +x ./add-host.bash
 `
 
 Execute the script as follows:
