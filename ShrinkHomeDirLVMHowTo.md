@@ -44,5 +44,5 @@ happy happy joy joy
     lvremove -f /dev/mapper/*home
     sed -i '/home/d' /etc/fstab
     lvresize -l +100%FREE /dev/mapper/*root
-    if uname -r | grep -q el6; then resize2fs -f /dev/mapper/*root; else xfs_growfs / && mount / -o     inode64,remount; fi
+    xfs_growfs / && mount / -o     inode64,remount
 
