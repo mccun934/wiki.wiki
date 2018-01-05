@@ -25,6 +25,8 @@ Look for the serial id:
 ls ../entitlement_certificates/955001819050386262.pem 
 ../entitlement_certificates/955001819050386262.pem
 ```
+5. Copy that file to your Satellite
+6. Install pulp-admin: [https://access.redhat.com/solutions/1295653](https://access.redhat.com/solutions/1295653)
 
 
 
