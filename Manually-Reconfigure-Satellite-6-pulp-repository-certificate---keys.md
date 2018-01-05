@@ -7,5 +7,4 @@ If you are unable to perform a full manifest refresh in your Satellite 6 and nee
 
 `# unzip manifest_89908234sa234-j980-34345-f234a-e2345a23426.zip`
 `# unzip manifest_89908234sa234-j980-34345-f234a-e2345a23426.zip`
-
 1. Un
