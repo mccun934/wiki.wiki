@@ -33,7 +33,7 @@ ls ../entitlement_certificates/955001819050386262.pem
 ```
 8. Synchronize the repository as usual
 
-## NOTE: If you then later successfully re-import a new Subscription Manifest, this configuration will be overriden
+### NOTE: If you then later successfully re-import a new Subscription Manifest, this configuration will be overriden
 
 
 
