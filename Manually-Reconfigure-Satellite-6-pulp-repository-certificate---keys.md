@@ -25,8 +25,13 @@ Look for the serial id:
 ls ../entitlement_certificates/955001819050386262.pem 
 ../entitlement_certificates/955001819050386262.pem
 ```
-5. Copy that file to your Satellite
+5. Copy that file to your Satellite, to a directory you are sure the Apache user can read (check SELinux and file perms)
 6. Install pulp-admin: [https://access.redhat.com/solutions/1295653](https://access.redhat.com/solutions/1295653)
+7. Update repo you wish to sync to use the certificate + key (they are all in one file):
+
+```
+#  pulp-admin rpm repo update --feed-cert /etc/temp-certs/2573587267748469775.pem --feed-key /etc/temp-certs/2573587267748469775.pem --repo-id ExpiredManifest-Red_Hat_Satellite-Red_Hat_Satellite_6_2_for_RHEL_7_Server_RPMs_x86_64
+```
 
 
 
