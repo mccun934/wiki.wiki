@@ -3,12 +3,12 @@ If you are unable to perform a full manifest refresh in your Satellite 6 and nee
 
 # Steps
 1. Obtain the latest subscription manifest by re-downloading it from access.redhat.com
-1. Expand the manifest:
+2. Expand the manifest:
 ```
 # unzip manifest_89908234sa234-j980-34345-f234a-e2345a23426.zip
 # unzip consumer_export.zip
 ```
-1. Find entitlement certificate JSON for product you wish to sync:
+3. Find entitlement certificate JSON for product you wish to sync:
 ```
 # cd export/entitlements
 # grep --with-filename "Red Hat Enterprise Linux" *
@@ -20,7 +20,7 @@ Look for the serial id:
             "serial": {
                 "id": 955001819050386262,
 ```
-1. Match that to the Entitlement Certificate:
+4. Match that to the Entitlement Certificate:
 ```
 ls ../entitlement_certificates/955001819050386262.pem 
 ../entitlement_certificates/955001819050386262.pem
