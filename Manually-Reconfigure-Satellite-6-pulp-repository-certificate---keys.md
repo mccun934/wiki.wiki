@@ -28,13 +28,12 @@ ls ../entitlement_certificates/955001819050386262.pem
 5. Copy that file to your Satellite, to a directory you are sure the Apache user can read (check SELinux and file perms)
 6. Install pulp-admin: [https://access.redhat.com/solutions/1295653](https://access.redhat.com/solutions/1295653)
 7. Update repo you wish to sync to use the certificate + key (they are all in one file):
-
 ```
-#  pulp-admin rpm repo update --feed-cert /etc/temp-certs/2573587267748469775.pem --feed-key /etc/temp-certs/2573587267748469775.pem --repo-id ExpiredManifest-Red_Hat_Satellite-Red_Hat_Satellite_6_2_for_RHEL_7_Server_RPMs_x86_64
+#  pulp-admin rpm repo update --feed-cert /etc/temp-certs/2573587267748469775.pem --feed-key /etc/temp-certs/955001819050386262.pem --repo-id ExpiredManifest-Red_Hat_Enterprise_Linux_Server-Red_Hat_Enterprise_Linux_7_Server_RPMs_x86_64_7Server
 ```
 8. Synchronize the repository as usual
 
-
+## NOTE: If you then later successfully re-import a new Subscription Manifest, this configuration will be overriden
 
 
 
