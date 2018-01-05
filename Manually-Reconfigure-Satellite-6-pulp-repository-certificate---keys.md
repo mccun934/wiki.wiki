@@ -32,6 +32,7 @@ ls ../entitlement_certificates/955001819050386262.pem
 ```
 #  pulp-admin rpm repo update --feed-cert /etc/temp-certs/2573587267748469775.pem --feed-key /etc/temp-certs/2573587267748469775.pem --repo-id ExpiredManifest-Red_Hat_Satellite-Red_Hat_Satellite_6_2_for_RHEL_7_Server_RPMs_x86_64
 ```
+8. Synchronize the repository as usual
 
 
 
