@@ -2,19 +2,26 @@ Recommended reading for leaders within an Engineering Organization:
 
 ## Books
 
+* [Resilient Management by Lara Hogan](https://resilient-management.com/)
 * [Staff Engineer: Leadership beyond the management track by Will Larson](https://staffeng.com/book)
 * [The Art of Leadership - Small Things Done Well](https://www.oreilly.com/library/view/the-art-of/9781492045687/)
 * [An Elegant Puzzle: Systems of Eng Management.](https://lethain.com/elegant-puzzle/)
 
 ## Newsletters/Journals
 
-* [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/)
+* [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/) - This one is worth the subscription
 * [Diego Ballona](https://www.dballona.com/)
+* [LeadDev](https://leaddev.com/)
 
 ## Twitter Follows
 
+* https://twitter.com/lara_hogan
 * https://twitter.com/dballona
 * https://twitter.com/skamille
 * https://twitter.com/dbsmasher
-* 
+* https://twitter.com/Carnage4Life
+* https://twitter.com/mipsytipsy
+* https://twitter.com/tsunamino
+* https://twitter.com/TheLeadDev
+* https://twitter.com/GergelyOrosz
 
