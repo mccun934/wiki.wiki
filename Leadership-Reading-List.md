@@ -16,6 +16,7 @@ Recommended reading for leaders within an Engineering Organization:
 ## Hiring
 * [Wanted by Rands - A classic article on the basics of hiring as an Engineering Manager](https://randsinrepose.com/archives/wanted/)
 * [Hiring Software Engineers](https://newsletter.pragmaticengineer.com/p/hiring-software-engineers)
+* [Hiring a Diverse Team](https://newsletter.pragmaticengineer.com/p/hiring-a-diverse-team?s=w)
 
 ## Twitter Follows
 
