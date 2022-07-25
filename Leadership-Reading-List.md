@@ -13,6 +13,9 @@ Recommended reading for leaders within an Engineering Organization:
 * [Diego Ballona](https://www.dballona.com/)
 * [LeadDev](https://leaddev.com/)
 
+## Hiring
+* [Wanted - A classic article on the basics of hiring as an Engineering Manager](https://randsinrepose.com/archives/wanted/)
+
 ## Twitter Follows
 
 * https://twitter.com/lara_hogan
