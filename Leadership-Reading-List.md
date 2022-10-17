@@ -9,6 +9,7 @@ Recommended reading for leaders within an Engineering Organization:
 
 ## Newsletters/Journals
 
+* [System Design @ ByteByteGo](https://blog.bytebytego.com/)
 * [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/) - This one is worth the subscription
 * [Diego Ballona](https://www.dballona.com/)
 * [LeadDev](https://leaddev.com/)
