@@ -19,6 +19,19 @@ Recommended reading for leaders within an Engineering Organization:
 * [Hiring Software Engineers](https://newsletter.pragmaticengineer.com/p/hiring-software-engineers)
 * [Hiring a Diverse Team](https://newsletter.pragmaticengineer.com/p/hiring-a-diverse-team?s=w)
 
+## Job Hunt (beyond the usual big job boards)
+
+* [HiringCafe - Job board that focuses on remote positions](https://hiring.cafe/)
+* [Engineering Manager Jobs - Eng Manager and higher job listings](https://engmgrjobs.com/)
+* [EnhanceCV - Resume Tooling](https://enhancv.com/)
+* [Earnbetter - Job hunting AI automation to tweak your resume + cover letter](https://earnbetter.com/)
+
+## Community
+
+* [Rand's Leadership Slack - 10k Eng Leaders on a Slack](https://randsinrepose.com/welcome-to-rands-leadership-slack/)
+* [Holyshit I'm a Manager Slack - Scroll to: "Join Our Slack Community!"](https://www.holyshitimamanager.com/#/home)
+
+
 ## Twitter Follows
 
 * https://twitter.com/lara_hogan
